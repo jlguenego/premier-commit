@@ -1,39 +1,41 @@
 # premier-commit
 
-Un utilitaire en ligne de commande (CLI) simple et rapide pour trouver la date du tout premier commit (le plus ancien) d'un dépôt Git, en analysant l'ensemble des branches.
+A simple and fast command-line interface (CLI) utility to find the date of the very first (oldest) commit of a Git repository, analyzing all branches.
 
-## Fonctionnalités
+## Features
 
-- Fonctionne avec des **chemins locaux** ou des **URLs distantes** (HTTPS, SSH).
-- Analyse **toutes les branches** pour trouver le véritable premier commit.
-- Utilise un clonage optimisé (`--bare --filter=blob:none`) pour les dépôts distants afin d'être le plus rapide possible.
-- Ne nécessite aucune installation globale si utilisé avec `npx`.
+- Works with **local paths** or **remote URLs** (HTTPS, SSH).
+- Analyzes **all branches** to find the true first commit.
+- Uses optimized cloning (`--bare --filter=blob:none`) for remote repositories to be as fast as possible.
+- Requires no global installation when used with `npx`.
 
-## Utilisation
+## Usage
 
-Vous pouvez exécuter l'outil directement via `npx` sans l'installer :
+You can run the tool directly via `npx` without installing it:
 
 ```bash
-npx premier-commit <url-ou-path-repo-git>
+npx premier-commit <url-or-path-git-repo>
 ```
 
-### Exemples
+### Examples
 
-Avec une URL distante (GitHub, GitLab, etc.) :
+With a remote URL (GitHub, GitLab, etc.):
+
 ```bash
 npx premier-commit https://github.com/facebook/react.git
 ```
 
-Avec un chemin local :
+With a local path:
+
 ```bash
-npx premier-commit ./mon-projet-local
+npx premier-commit ./my-local-project
 ```
 
-## Prérequis
+## Prerequisites
 
-- [Node.js](https://nodejs.org/) (version 14 ou supérieure recommandée)
-- [Git](https://git-scm.com/) installé et accessible dans votre PATH.
+- [Node.js](https://nodejs.org/) (version 14 or higher recommended)
+- [Git](https://git-scm.com/) installed and accessible in your PATH.
 
-## Licence
+## License
 
 MIT
