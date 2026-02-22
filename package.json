@@ -1,0 +1,22 @@
+{
+  "name": "premier-commit",
+  "version": "1.0.0",
+  "description": "Trouve la date du tout premier commit d'un dépôt Git (local ou distant).",
+  "main": "bin/premier-commit.js",
+  "bin": {
+    "premier-commit": "./bin/premier-commit.js"
+  },
+  "scripts": {
+    "start": "node ./bin/premier-commit.js"
+  },
+  "keywords": [
+    "git",
+    "commit",
+    "first",
+    "date",
+    "cli",
+    "utilitaire"
+  ],
+  "author": "",
+  "license": "MIT"
+}
